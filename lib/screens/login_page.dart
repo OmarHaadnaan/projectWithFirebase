@@ -30,12 +30,18 @@ class LoginPage extends StatelessWidget {
               SizedBox(height: 20),
               ElevatedButton(
                 onPressed: () async {
-                  auth.login(emailController.text, passwordController.text);
-
-                  Navigator.pushReplacement(
+                  final result = await auth.Login(
+                    emailController.text,
+                    passwordController.text,
                     context,
-                    MaterialPageRoute(builder: (context) => HomePage()),
                   );
+
+                  if (result != null && result["sucess"] == true) {
+                    Navigator.pushReplacement(
+                      context,
+                      MaterialPageRoute(builder: (_) => HomePage()),
+                    );
+                  }
                 },
                 child: Text("Login"),
               ),

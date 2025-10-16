@@ -47,20 +47,21 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyCDDlDOb9kHBRoj7n5CCSuds7geIp1-kTo',
-    appId: '1:575524321663:web:c55495b39b0b9ae933424a',
-    messagingSenderId: '575524321663',
-    projectId: 'firstdayfirebase',
-    authDomain: 'firstdayfirebase.firebaseapp.com',
-    storageBucket: 'firstdayfirebase.firebasestorage.app',
+    apiKey: 'AIzaSyBJ5ljnFNY-kaFsRR3txAgXsepm59pZR3I',
+    appId: '1:575464404701:web:58bc5823c9154714968d34',
+    messagingSenderId: '575464404701',
+    projectId: 'omar-sproject',
+    authDomain: 'omar-sproject.firebaseapp.com',
+    storageBucket: 'omar-sproject.firebasestorage.app',
+    measurementId: 'G-M99M9CECZG',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBDlqxfA_7jzmhpTu7gt03Z_1BXAHY9UhM',
-    appId: '1:575524321663:android:74482d9270db901833424a',
-    messagingSenderId: '575524321663',
-    projectId: 'firstdayfirebase',
-    storageBucket: 'firstdayfirebase.firebasestorage.app',
+    apiKey: 'AIzaSyBXW4LncD3976EOA8hTCmWv-EPe4-Eh2wc',
+    appId: '1:575464404701:android:903582b1e431a173968d34',
+    messagingSenderId: '575464404701',
+    projectId: 'omar-sproject',
+    storageBucket: 'omar-sproject.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
