@@ -1,13 +1,51 @@
 {
   "project_info": {
-    "project_number": "575464404701",
-    "project_id": "omar-sproject",
-    "storage_bucket": "omar-sproject.firebasestorage.app"
+    "project_number": "725619072843",
+    "project_id": "chatapp-4a00d",
+    "storage_bucket": "chatapp-4a00d.appspot.com"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:575464404701:android:903582b1e431a173968d34",
+        "mobilesdk_app_id": "1:725619072843:android:2fd75738a9220eb1f752ce",
+        "android_client_info": {
+          "package_name": "com.casqi.efiiri"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_qywr-UPTWn5xb-GfxlQvFj32pEcXrlo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725619072843:android:4e4a3d3f3deb8d23f752ce",
+        "android_client_info": {
+          "package_name": "com.example.chatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_qywr-UPTWn5xb-GfxlQvFj32pEcXrlo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725619072843:android:fa68e0c8cbefd908f752ce",
         "android_client_info": {
           "package_name": "com.example.flutter_application_1"
         }
@@ -15,7 +53,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyBXW4LncD3976EOA8hTCmWv-EPe4-Eh2wc"
+          "current_key": "AIzaSyA_qywr-UPTWn5xb-GfxlQvFj32pEcXrlo"
         }
       ],
       "services": {

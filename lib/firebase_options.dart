@@ -47,21 +47,20 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyBJ5ljnFNY-kaFsRR3txAgXsepm59pZR3I',
-    appId: '1:575464404701:web:58bc5823c9154714968d34',
-    messagingSenderId: '575464404701',
-    projectId: 'omar-sproject',
-    authDomain: 'omar-sproject.firebaseapp.com',
-    storageBucket: 'omar-sproject.firebasestorage.app',
-    measurementId: 'G-M99M9CECZG',
+    apiKey: 'AIzaSyAEybEN-tdppqxpZkH8881bD8mtPtdCYx0',
+    appId: '1:725619072843:web:10e82654d0bf7631f752ce',
+    messagingSenderId: '725619072843',
+    projectId: 'chatapp-4a00d',
+    authDomain: 'chatapp-4a00d.firebaseapp.com',
+    storageBucket: 'chatapp-4a00d.appspot.com',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBXW4LncD3976EOA8hTCmWv-EPe4-Eh2wc',
-    appId: '1:575464404701:android:903582b1e431a173968d34',
-    messagingSenderId: '575464404701',
-    projectId: 'omar-sproject',
-    storageBucket: 'omar-sproject.firebasestorage.app',
+    apiKey: 'AIzaSyA_qywr-UPTWn5xb-GfxlQvFj32pEcXrlo',
+    appId: '1:725619072843:android:fa68e0c8cbefd908f752ce',
+    messagingSenderId: '725619072843',
+    projectId: 'chatapp-4a00d',
+    storageBucket: 'chatapp-4a00d.appspot.com',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
